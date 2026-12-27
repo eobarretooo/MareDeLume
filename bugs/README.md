@@ -6,6 +6,7 @@ A versão **1.0.0** ainda tem estes bugs. As correções entram na próxima vers
 
 | Bug | Onde |
 |---|---|
+| [Placa do cais que precisava ser lida a cada salto](#salto) | Vila do Lume |
 | [Parede invisível na relva](#parede-invisivel) | Aurora, Bruma e Ébano |
 | [Morro que parecia imagem colada](#morro) | Aurora, Bruma e Ébano |
 | [Missão escondida atrás da placa](#placa) | Vila do Lume |
@@ -13,6 +14,20 @@ A versão **1.0.0** ainda tem estes bugs. As correções entram na próxima vers
 | [Postes virados para fora do caminho](#postes) | Vila do Lume |
 | [Som que continuava depois de pular a cena](#som) | Cenas |
 | [Esquiva perfeita que não contava](#esquiva) | Combate |
+
+<a name="salto"></a>
+
+## Placa do cais que precisava ser lida a cada salto
+
+**O que acontecia:** para saltar até Aurora, era preciso ler a placa e a fala inteira todas as vezes.
+
+**Por quê:** o jogo não guardava que a placa já tinha sido lida.
+
+**Como ficou:** a placa conta a história uma vez. Depois, o mesmo botão mostra **Pular do cais** e vai direto à pergunta do salto.
+
+| Antes: ler de novo, mesmo após seis saltos | Depois: pular direto |
+|:---:|:---:|
+| <img src="imagens/salto-antes.png" width="400" alt="Lia no cais com o aviso Ler a placa do cais"> | <img src="imagens/salto-depois.png" width="400" alt="Lia no cais com o aviso Pular do cais"> |
 
 <a name="parede-invisivel"></a>
 

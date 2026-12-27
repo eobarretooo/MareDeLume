@@ -6,6 +6,7 @@ A versão **1.0.0** ainda tem estes bugs. As correções entram na próxima vers
 
 | Bug | Onde |
 |---|---|
+| [Câmera longe demais da Lia](#camera) | Vila do Lume |
 | [Placa do cais que precisava ser lida a cada salto](#salto) | Vila do Lume |
 | [Parede invisível na relva](#parede-invisivel) | Aurora, Bruma e Ébano |
 | [Morro que parecia imagem colada](#morro) | Aurora, Bruma e Ébano |
@@ -14,6 +15,24 @@ A versão **1.0.0** ainda tem estes bugs. As correções entram na próxima vers
 | [Postes virados para fora do caminho](#postes) | Vila do Lume |
 | [Som que continuava depois de pular a cena](#som) | Cenas |
 | [Esquiva perfeita que não contava](#esquiva) | Combate |
+
+<a name="camera"></a>
+
+## Câmera longe demais da Lia
+
+**O que acontecia:** no cais e perto da oficina do Nilo, a câmera se afastava tanto que Lia ia parar no canto da tela.
+
+**Por quê:** nesses pontos a câmera se desloca de propósito para mostrar a baleia. O deslocamento era grande demais, e o do Nilo pegava até a porta da oficina.
+
+**Como ficou:** Lia fica perto do meio da tela, e a baleia continua à vista. O mesmo ajuste vale para a ponta leste da vila.
+
+| Antes: no cais | Depois: no cais |
+|:---:|:---:|
+| <img src="imagens/camera-cais-antes.png" width="400" alt="Lia no alto da tela, com o céu ocupando quase tudo"> | <img src="imagens/camera-cais-depois.png" width="400" alt="Lia perto do meio da tela, com o cais e a baleia à vista"> |
+
+| Antes: com o Nilo | Depois: com o Nilo |
+|:---:|:---:|
+| <img src="imagens/camera-nilo-antes.png" width="400" alt="Lia no canto direito e a oficina cortada"> | <img src="imagens/camera-nilo-depois.png" width="400" alt="Lia no meio da tela e a oficina inteira à vista"> |
 
 <a name="salto"></a>
 

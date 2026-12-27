@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="182" height="28" viewBox="0 0 182 28" role="img" aria-label="Discord Rich Presence">
+<title>Discord Rich Presence</title>
+<path fill="#17243f" d="M3 0H179v3h3v22h-3v3H3v-3H0V3h3z"/>
+<path fill="#aeafff" d="M3 26H179v2H3z"/>
+<path fill="#aeafff" transform="translate(9 7)" d="M0 1h13v9H5l-3 3v-3H0z"/>
+<text x="100.5" y="18" fill="#fff5df" font-family="Verdana,Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Discord Rich Presence</text></svg>

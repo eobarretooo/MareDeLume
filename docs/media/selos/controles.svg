@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="28" viewBox="0 0 230 28" role="img" aria-label="Teclado + mouse · Xbox / PS">
+<title>Teclado + mouse · Xbox / PS</title>
+<path fill="#17243f" d="M3 0H227v3h3v22h-3v3H3v-3H0V3h3z"/>
+<path fill="#90e6c5" d="M3 26H227v2H3z"/>
+<path fill="#90e6c5" transform="translate(9 7)" d="M1 3h12v7H1z M0 6h3v6H0z M11 6h3v6h-3z"/>
+<text x="124.5" y="18" fill="#fff5df" font-family="Verdana,Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Teclado + mouse · Xbox / PS</text></svg>

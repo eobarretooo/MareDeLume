@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="28" viewBox="0 0 110 28" role="img" aria-label="Godot 4.8">
+<title>Godot 4.8</title>
+<path fill="#17243f" d="M3 0H107v3h3v22h-3v3H3v-3H0V3h3z"/>
+<path fill="#87ceff" d="M3 26H107v2H3z"/>
+<path fill="#87ceff" transform="translate(9 7)" d="M5 0h4v4h4v4H9v4H5V8H1V4h4z"/>
+<text x="64.5" y="18" fill="#fff5df" font-family="Verdana,Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Godot 4.8</text></svg>

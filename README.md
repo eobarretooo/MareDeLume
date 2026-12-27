@@ -166,7 +166,7 @@ A interface acompanha o último dispositivo usado. Se o controle de PlayStation 
 
 ## Como jogar
 
-O jogo ainda não está disponível para baixar. Quando uma versão for lançada, ela vai aparecer na aba **Releases** desta página, com o hash SHA-256 para conferir o arquivo.
+**[Baixar a versão mais recente](https://github.com/eobarretooo/MareDeLume/releases/latest)**. Extraia o ZIP e abra `MareDeLume.exe`, sem instalar nada. A página da versão traz o hash SHA-256 e explica o aviso que o Windows pode mostrar.
 
 É para **Windows x64** e funciona offline. Escolha **Novo jogo** para começar ou **Continuar** para retomar uma partida. O jogo salva automaticamente. Sair durante uma incursão devolve Lia à vila, sem guardar a sala em andamento.
 
